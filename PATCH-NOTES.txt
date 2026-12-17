@@ -1,0 +1,10 @@
+Icon Gradients + More Icons compatibility source patch
+
+Changes:
+- Re-enabled More Icons integration in PointsLayer (gradient editor preview).
+- Re-enabled More Icons integration in IconButton (icon selector buttons).
+- Added More Icons >=3.0.2 as a runtime dependency for the API header/export.
+
+Important: This is PATCHED SOURCE, NOT a compiled .geode mod. It must be built with
+the matching Geode SDK (6.1.0) and dependency headers/libraries. Back up the original
+mod and do not install this ZIP directly into Geode.

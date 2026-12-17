@@ -1,0 +1,19 @@
+ICON GRADIENTS + MORE ICONS — WINDOWS BUILD
+
+This is modified Icon Gradients source, not a standalone add-on.
+It keeps the original Geode mod ID: zilko.icon_gradients.
+Back up your current mod before replacing it.
+
+Build using GitHub Actions:
+1. Create a new GitHub repository.
+2. Upload the CONTENTS of this folder (not the outer ZIP folder).
+3. Commit the files to the main branch.
+4. Open the repository's Actions tab.
+5. Select "Build Icon Gradients for Windows".
+6. Click "Run workflow" if it has not started automatically.
+7. When it finishes successfully, open the run and download the artifact
+   named "Icon-Gradients-More-Icons-Windows".
+8. Extract the artifact and install the .geode file through Geode.
+
+The build has NOT been run or tested in-game in this environment.
+If GitHub Actions reports an error, share the build log before installing.
